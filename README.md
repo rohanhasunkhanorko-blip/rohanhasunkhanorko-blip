@@ -1,4 +1,4 @@
-# Hi, I'm Rohan Hasan Khan Orko 👋
+# Hi, I'm Rohan Hasan Khan  👋
 
 First-year Computer Science student interested in backend development, competitive programming, and game development.
 
