@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋 I'm Rohan
 
-<!--
-**rohanhasunkhanorko-blip/rohanhasunkhanorko-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Student
 
-Here are some ideas to get you started:
+🌱 Currently learning:
+- C++
+- Python
+- Godot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Goals for 2026
+- Improve Codeforces rating
+- Build real-world projects
+- Create my own game studio
+
+## Tech Stack
+- C++
+- Python
+- HTML
+- CSS
+- Git
+- GitHub
+- Godot
